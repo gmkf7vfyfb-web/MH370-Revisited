@@ -1,0 +1,24 @@
+site_id,name,network,kind,lat,lon,water_depth_m,sensor_depth_m,position_source_id,position_note,region,notes
+H01W,Cape Leeuwin,IMS (CTBTO),IMS hydrophone triad,-34.89030333333333,114.14263666666666,,1055.0,fdsn_earthscope,mean of 3 hydrophone elements valid on 2014-03-08,Indian Ocean,
+H08S,Diego Garcia South,IMS (CTBTO),IMS hydrophone triad,-7.63938,72.483828,,1376.0,fdsn_earthscope,mean of 3 hydrophone elements valid on 2014-03-08,Indian Ocean,
+H08N,Diego Garcia North,IMS (CTBTO),IMS hydrophone triad,-6.337533333333333,71.00207733333333,,1224.3333333333333,fdsn_earthscope,mean of 3 hydrophone elements valid on 2014-03-08,Indian Ocean,
+H11N,Wake Island North,IMS (CTBTO),IMS hydrophone triad,19.720513666666665,166.899582,,730.6666666666666,fdsn_earthscope,mean of 3 hydrophone elements valid on 2014-03-08,Pacific Ocean,
+H11S,Wake Island South,IMS (CTBTO),IMS hydrophone triad,18.498256666666666,166.69724533333334,,739.3333333333334,fdsn_earthscope,mean of 3 hydrophone elements valid on 2014-03-08,Pacific Ocean,
+H10N,Ascension Island North,IMS (CTBTO),IMS hydrophone triad,-7.838131,-14.489796666666669,,847.3333333333334,fdsn_earthscope,mean of 3 hydrophone elements valid on 2014-03-08,Atlantic Ocean,
+H10S,Ascension Island South,IMS (CTBTO),IMS hydrophone triad,-8.951005666666667,-14.652213333333334,,860.0,fdsn_earthscope,mean of 3 hydrophone elements valid on 2014-03-08,Atlantic Ocean,
+H04S,Crozet Islands South,IMS (CTBTO),IMS hydrophone triad,,,,,,position not in the held files or the FDSN EarthScope station list (searched at build),Indian Ocean,
+H03S,Juan Fernandez South,IMS (CTBTO),IMS hydrophone triad,,,,,,position not in the held files or the FDSN EarthScope station list (searched at build),Pacific Ocean,
+H03N,Juan Fernandez North,IMS (CTBTO),IMS hydrophone triad,,,,,,position not in the held files or the FDSN EarthScope station list (searched at build),Pacific Ocean,
+NCRO,NCRO,OHASISBIO,autonomous hydrophone (moored),-41.24883,53.08417,3310.0,1050.0,royer2016,Royer 2016 Table 1 (digitised text layer),Indian Ocean,
+WKER,WKER,OHASISBIO,autonomous hydrophone (moored),-46.61783,60.57,4530.0,970.0,royer2016,Royer 2016 Table 1 (digitised text layer),Indian Ocean,
+SWAMS1,SWAMS1,OHASISBIO,autonomous hydrophone (moored),-43.04367,74.605,3450.0,1090.0,royer2016,Royer 2016 Table 1 (digitised text layer),Indian Ocean,Table 1 prints 43˚02.62’E for the latitude (typo); taken as S
+SWAMS2,SWAMS2,OHASISBIO,autonomous hydrophone (moored),-42.9755,74.52483,3460.0,1100.0,royer2016,Royer 2016 Table 1 (digitised text layer),Indian Ocean,
+SWAMS3,SWAMS3,OHASISBIO,autonomous hydrophone (moored),-42.95883,74.6295,3450.0,1090.0,royer2016,Royer 2016 Table 1 (digitised text layer),Indian Ocean,
+NEAMS,NEAMS,OHASISBIO,autonomous hydrophone (moored),-31.56867,83.18933,3850.0,1090.0,royer2016,Royer 2016 Table 1 (digitised text layer),Indian Ocean,
+SSEIR,SSEIR,OHASISBIO,autonomous hydrophone (moored),-33.51633,70.87617,4180.0,1180.0,royer2016,Royer 2016 Table 1 (digitised text layer),Indian Ocean,
+MAD,MAD,OHASISBIO,autonomous hydrophone (moored),-26.08317,58.14,5220.0,1260.0,royer2016,Royer 2016 Table 1 (digitised text layer),Indian Ocean,
+IMOS3315,Perth Canyon logger 3315,IMOS (Curtin CMST),seabed logger (duty-cycled),-31.867216666666668,115.00113333333333,,,imos_curtin_2014,Curtin metadata MH370/3315_3250_3376__MetaData.txt,Indian Ocean,Water and receiver depth 'not noted' in the metadata
+IMOS3250,Scott Reef logger 3250,IMOS (Curtin CMST),seabed logger (duty-cycled),-15.483366666666667,121.251,216.0,216.0,imos_curtin_2014,Curtin metadata MH370/3315_3250_3376__MetaData.txt,Indian Ocean,
+IMOS3376,Perth Canyon logger 3376,IMOS (Curtin CMST),seabed logger (duty-cycled),-31.842166666666667,115.01373333333333,,,imos_curtin_2014,Curtin metadata MH370/3315_3250_3376__MetaData.txt,Indian Ocean,Water and receiver depth 'not noted' in the metadata
+IMOS3274,Portland logger 3274,IMOS (Curtin CMST),seabed logger (duty-cycled),-38.536966666666665,141.24756666666667,,,imos_curtin_2014,Curtin metadata Portland_MH370/MetaData_3274_3275.txt,"Southern Ocean (off Portland, Victoria)",Water and receiver depth 'not noted' in the metadata
+IMOS3275,Portland logger 3275,IMOS (Curtin CMST),seabed logger (duty-cycled),-38.542433333333335,141.22558333333333,,,imos_curtin_2014,Curtin metadata Portland_MH370/MetaData_3274_3275.txt,"Southern Ocean (off Portland, Victoria)",Water and receiver depth 'not noted' in the metadata

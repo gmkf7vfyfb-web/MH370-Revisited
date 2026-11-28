@@ -1,0 +1,22 @@
+sensor_id,site_id,lat,lon,depth_m,sample_rate_hz,epoch_start,description,position_source_id
+H01W1,H01W,-34.892899,114.1539,1063.0,250.0,2001-08-28T00:00:00.0000,1 to 100 Hz HiTech hydrophone and datalogger,fdsn_earthscope
+H01W2,H01W,-34.897079,114.134033,1046.0,250.0,2004-06-02T00:00:00.0000,1 to 100 Hz HiTech hydrophone and datalogger,fdsn_earthscope
+H01W3,H01W,-34.880932,114.139977,1056.0,250.0,2004-06-02T00:00:00.0000,1 to 100 Hz HiTech hydrophone and datalogger,fdsn_earthscope
+H08S1,H08S,-7.6453,72.474403,1413.0,250.0,2002-01-17T00:00:00.0000,USAEDS HiTech hydrophone and datalogger,fdsn_earthscope
+H08S2,H08S,-7.64534,72.493248,1356.0,250.0,2002-01-17T00:00:00.0000,USAEDS EDO hydrophone and datalogger,fdsn_earthscope
+H08S3,H08S,-7.6275,72.483833,1359.0,250.0,2002-01-17T00:00:00.0000,USAEDS HiTech hydrophone and datalogger,fdsn_earthscope
+H08N1,H08N,-6.3421,71.014297,1248.0,250.0,2002-01-17T00:00:00.0000,USAEDS HiTech hydrophone,fdsn_earthscope
+H08N2,H08N,-6.32506,71.000053,1243.0,250.0,2002-01-17T00:00:00.0000,USAEDS EDO hydrophone and datalogger,fdsn_earthscope
+H08N3,H08N,-6.34544,70.991882,1182.0,250.0,2002-01-17T00:00:00.0000,USAEDS HiTech hydrophone,fdsn_earthscope
+H11N1,H11N,19.71356,166.891083,731.0,250.0,2007-02-12T00:00:00.0000,HiTech 1 to 100 Hz hydrophone and datalogger,fdsn_earthscope
+H11N2,H11N,19.730801,166.897675,732.0,250.0,2007-02-12T00:00:00.0000,HiTech 1 to 100 Hz hydrophone and datalogger,fdsn_earthscope
+H11N3,H11N,19.71718,166.909988,729.0,250.0,2007-02-12T00:00:00.0000,HiTech 1 to 100 Hz hydrophone and datalogger,fdsn_earthscope
+H11S1,H11S,18.50827,166.700272,750.0,250.0,2007-02-12T00:00:00.0000,HiTec 1 to 100 Hz hydrophone and datalogger,fdsn_earthscope
+H11S2,H11S,18.49082,166.705002,742.0,250.0,2007-02-12T00:00:00.0000,HiTec 1 to 100 Hz hydrophone and datalogger,fdsn_earthscope
+H11S3,H11S,18.49568,166.686462,726.0,250.0,2007-02-12T00:00:00.0000,HiTec 1 to 100 Hz hydrophone and datalogger,fdsn_earthscope
+H10N1,H10N,-7.845673,-14.48023,847.0,,2004-09-14T00:00:00.0000,"Ascension Island Hydroacoustic Site N1, United Kingdom",fdsn_earthscope
+H10N2,H10N,-7.82779,-14.48748,845.0,,2004-09-14T00:00:00.0000,"Ascension Iland Hydroacoustic Site N2, United Kingdom",fdsn_earthscope
+H10N3,H10N,-7.84093,-14.50168,850.0,,2004-09-14T00:00:00.0000,"Ascension Island Hydroacoustic Site N3, United Kingdom",fdsn_earthscope
+H10S1,H10S,-8.941177,-14.64843,865.0,,2004-09-14T00:00:00.0000,"Ascencion Island Hydroacoustic Site S1, United Kingdom",fdsn_earthscope
+H10S2,H10S,-8.9591,-14.64531,852.0,,2004-09-14T00:00:00.0000,"Ascension Island Site S2, United Kingdom",fdsn_earthscope
+H10S3,H10S,-8.95274,-14.6629,863.0,,2004-09-14T00:00:00.0000,"Ascension Island Hydroacoustic Site S3, United Kingdom",fdsn_earthscope
